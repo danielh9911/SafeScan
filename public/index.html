@@ -1,0 +1,49 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>Check - SafeScan</title>
+  </head>
+  <body>
+    <header class="nav">
+      <span class="safescan">SafeScan</span>
+      <nav>
+        <a href="/" class="active">Check</a>
+        <a href="/myList.html">My List</a>
+        <a href="/history.html">History</a>
+        <a href="/about.html">About</a>
+        <a href="/help.html">Help</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h1>Is this food safe for me?</h1>
+        <p class="muted">Type a barcode or product name to check it</p>
+
+        <form id="checkForm" class="row">
+          <input id="code" placeholder="Barcode number or product name">
+          <button id="checkBtn" disabled>Check</button>
+        </form>
+
+        <p id="error" class="error" hidden></p>
+        <div id="matches"></div>
+
+        <article id="result" class="result" hidden>
+          <h2 id="verdict"></h2>
+          <p id="contains" class="error" hidden></p>
+          <p id="mayContain" class="maybe" hidden></p>
+          <img id="productImg" hidden>
+          <h3><span id="productName"></span><span id="productCode" class="muted code"></span></h3>
+          <p id="missingInfo" class="beware" hidden>Beware: Information for this product is missing, so it may contain things that aren't shown here. Check the label to be sure.</p>
+          <svg id="barcode"></svg>
+          <p><strong>Allergens:</strong> <span id="allergens"></span></p>
+          <p><strong>May contain traces of:</strong> <span id="traces"></span></p>
+          <p><strong>Ingredients:</strong> <span id="ingredients"></span></p>
+        </article>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.12.3/dist/JsBarcode.all.min.js"></script>
+    <script src="/js/visitor.js"></script>
+    <script src="/js/home.js"></script>
+  </body>
+</html>

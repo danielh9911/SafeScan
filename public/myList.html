@@ -1,0 +1,33 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>My List - SafeScan</title>
+  </head>
+  <body>
+    <header class="nav">
+      <span class="safescan">SafeScan</span>
+      <nav>
+        <a href="/">Check</a>
+        <a href="/myList.html" class="active">My List</a>
+        <a href="/history.html">History</a>
+        <a href="/about.html">About</a>
+        <a href="/help.html">Help</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h1>My List</h1>
+        <p class="muted">Select what you are allergic to. Scans check against this list</p>
+        <div id="allergenButtons" class="allergenButtons"></div>
+        <form id="addForm" class="row">
+          <input id="custom" placeholder="Add another ingredient, ex. palm oil">
+          <button id="addBtn" disabled>Add</button>
+        </form>
+        <ul id="suggestionList" class="suggestionList"></ul>
+      </section>
+    </main>
+    <script src="/js/visitor.js"></script>
+    <script src="/js/myList.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/style.css">
+    <title>History - SafeScan</title>
+  </head>
+  <body>
+    <header class="nav">
+      <span class="safescan">SafeScan</span>
+      <nav>
+        <a href="/">Check</a>
+        <a href="/myList.html">My List</a>
+        <a href="/history.html" class="active">History</a>
+        <a href="/about.html">About</a>
+        <a href="/help.html">Help</a>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h1>History</h1>
+        <p id="summary"></p>
+        <h2>Most common allergens</h2>
+        <canvas id="chart"></canvas>
+        <ul id="history" class="history"></ul>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+    <script src="/js/visitor.js"></script>
+    <script src="/js/history.js"></script>
+  </body>
+</html>
